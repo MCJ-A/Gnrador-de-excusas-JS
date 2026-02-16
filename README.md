@@ -1,0 +1,1 @@
+# Gnrador-de-excusas-JS
